@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="h-dvh bg-gray-200">
+    <h1 class="text-5xl text-center my-10 text-purple-500" >Oyun Skor Toplama</h1>
+    <div class="container mx-auto" >
+        <button class="border p-2 rounded-md bg-fuchsia-500 text-gray-50 shadow-lg block mx-auto my-5 hover:opacity-70 duration-300" id="skorButton">KAYDET</button>
+        <div class="  flex justify-center gap-5">
+            <div>
+                <input class="bg-yellow-500 p-2 rounded-sm shadow-md text-black font-bold text-center placeholder:text-black"    id="input1" placeholder="Skor 1" />
+                <p class="text-yellow-500 border p-2 rounded-md shadow-md my-2 text-lg flex justify-between items-center"    ><span>Toplam Skor:   </span>      <span id="totalSkor1">0</span></p>
+                <div id="skorsPlayerOne">
+
+                </div>
+            </div>
+            <div>
+                <input   class="bg-red-500  p-2 rounded-sm shadow-md text-black font-bold text-center"   id="input2" placeholder="Skor 2" />
+                <p class=" text-red-500 border p-2 rounded-md shadow-md my-2 text-lg flex justify-between items-center" >Toplam Skor:        <span id="totalSkor2">0</span></p>
+                <div id="skorsPlayerTwo">
+
+                </div>
+            </div>
+            <div>
+                <input    class="bg-blue-500  p-2 rounded-sm shadow-md text-black font-bold text-center"       id="input3" placeholder="Skor 3" />
+                <p class="text-blue-500 border p-2 rounded-md shadow-md my-2 text-lg flex justify-between items-center"      >Toplam Skor:       <span id="totalSkor3">0</span></p>
+                <div id="skorsPlayerThree">
+
+                </div>
+            </div>
+         
+            <div>
+                <input   class="bg-green-500  p-2 rounded-sm shadow-md text-black font-bold text-center"     id="input4" placeholder="Skor 4" />
+                <p class="text-green-500 border p-2 rounded-md shadow-md my-2 text-lg flex justify-between items-center"      >Toplam Skor:        <span id="totalSkor4">0</span></p>
+                
+                <div id="skorsPlayerFour">
+
+                </div>
+            </div>
+       
+           
+
+        </div>
+
+        
+    </div>
+
+
+  
+    <script src="./skor.js"></script>
+</body>
+</html>
